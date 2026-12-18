@@ -1,17 +1,3 @@
----
-title: Job Placement Tracker
-emoji: 🎓
-colorFrom: blue
-colorTo: indigo
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: AI alumni job change detection and outreach
-python_version: "3.10"
----
-
 # Job Placement Tracker
 
 Detects alumni job changes from LinkedIn profiles and drafts personalized outreach messages.
